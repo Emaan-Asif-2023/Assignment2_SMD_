@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "129018034143",
+    "project_id": "assignmnet21",
+    "storage_bucket": "assignmnet21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129018034143:android:7bb2baa650d1de5879f66a",
+        "android_client_info": {
+          "package_name": "com.example.assignmnet21"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4pTlho3KBFz2It6BgkxSf5MOHYgOvpyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
